@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111114">
+<title>MIZUKO SHOP</title>
+<style>
+:root{--bg:#0d0d10;--card:#1b1b21;--line:#2b2b34;--muted:#a2a2ad;--gold:#ffc629;--white:#f5f5f7}
+*{box-sizing:border-box}body{margin:0;color:var(--white);background:radial-gradient(ellipse at 50% -20%,#393942 0,#17171c 42%,#0c0c0f 85%);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:28px 22px 48px}.nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:34px}.logo{font-size:20px;font-weight:950;letter-spacing:1.5px}.logo span{color:var(--gold)}.pill{background:#24242b;border:1px solid #383842;color:#c5c5ce;padding:7px 13px;border-radius:99px;font-size:12px;font-weight:800}
+h1{font-size:clamp(42px,7vw,60px);letter-spacing:-2.5px;line-height:1;margin:0 0 8px}.intro{color:var(--muted);margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.card{background:linear-gradient(145deg,#222229,#141418);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 14px 36px #0003}.card h2{font-size:17px;margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px;border-radius:9px}.item:nth-child(even){background:#ffffff08}.name{color:#b4b4bf}.price{color:var(--gold);font-weight:850;white-space:nowrap}.buy{border:0;border-radius:8px;background:var(--gold);color:#17130a;font-weight:850;padding:7px 10px;cursor:pointer;white-space:nowrap}.disabled{font-size:11px;color:#a0a0aa;border:1px solid #41414a;padding:4px 8px;border-radius:7px;white-space:nowrap}.note{font-size:12px;color:#858591;margin:10px 0 0}
+footer{border-top:1px solid var(--line);margin-top:30px;padding-top:16px;display:flex;justify-content:space-between;color:#777783;font-size:11px;letter-spacing:1.4px}
+dialog{width:min(92vw,460px);border:1px solid #41414b;border-radius:18px;background:#1a1a20;color:var(--white);padding:22px}dialog::backdrop{background:#000b;backdrop-filter:blur(4px)}.key{font-size:24px;font-weight:950;color:var(--gold);background:#101014;border:1px dashed #555;padding:14px;border-radius:12px;text-align:center;margin:14px 0}.actions{display:flex;gap:9px;flex-wrap:wrap}.actions a,.actions button{flex:1;text-align:center;text-decoration:none;padding:11px;border-radius:10px;font-weight:850;border:0;cursor:pointer}.discord{background:var(--gold);color:#17130a}.secondary{background:#303039;color:white}.notice{font-size:12px;color:#a2a2ad;margin-top:13px}
+@media(max-width:700px){.wrap{padding:20px 14px 35px}.grid{grid-template-columns:1fr}.card{padding:16px}.item{gap:7px}.name{font-size:14px}footer{flex-wrap:wrap}}
+</style></head>
+<body><main class="wrap">
+<header class="nav"><div class="logo">MIZUKO <span>SHOP</span></div><span class="pill">TARIFS</span></header>
+<h1>NOS PRIX</h1><p class="intro">Bienvenue chez MIZUKO. Sélectionne une prestation disponible pour préparer une commande.</p>
+<section class="grid">
+<article class="card"><h2>Nitro</h2>
+<div class="item"><span class="name">Offre Nitro officielle</span><span class="price">À définir</span><span class="disabled">Non activé</span></div>
+<p class="note">Rubrique conservée. Activation uniquement pour des cadeaux officiels et autorisés.</p></article>
+<article class="card"><h2>Server Boost</h2>
+<div class="item"><span class="name">Boost officiel</span><span class="price">À définir</span><span class="disabled">Non activé</span></div>
+<p class="note">Rubrique conservée. Aucune commande active pour le moment.</p></article>
+<article class="card"><h2>Décoration</h2>
+<div class="item"><span class="name">Déco 4.99</span><span class="price">1,50 € / 1,30 €</span><button class="buy" data-name="Déco 4.99" data-price="1,50 € / 1,30 €">Commander</button></div>
+<div class="item"><span class="name">Déco 5.99</span><span class="price">1,80 € / 1,54 €</span><button class="buy" data-name="Déco 5.99" data-price="1,80 € / 1,54 €">Commander</button></div>
+<div class="item"><span class="name">Déco 6.99</span><span class="price">2,50 € / 2,14 €</span><button class="buy" data-name="Déco 6.99" data-price="2,50 € / 2,14 €">Commander</button></div>
+<div class="item"><span class="name">Déco 7.99</span><span class="price">2,75 € / 2,50 €</span><button class="buy" data-name="Déco 7.99" data-price="2,75 € / 2,50 €">Commander</button></div>
+<div class="item"><span class="name">Déco 8.49</span><span class="price">2,85 € / 2,64 €</span><button class="buy" data-name="Déco 8.49" data-price="2,85 € / 2,64 €">Commander</button></div>
+<div class="item"><span class="name">Déco 8.99</span><span class="price">3,05 € / 2,79 €</span><button class="buy" data-name="Déco 8.99" data-price="3,05 € / 2,79 €">Commander</button></div>
+<div class="item"><span class="name">Déco 9.99</span><span class="price">3,60 € / 3,24 €</span><button class="buy" data-name="Déco 9.99" data-price="3,60 € / 3,24 €">Commander</button></div>
+<div class="item"><span class="name">Déco 11.99</span><span class="price">4,35 € / 3,89 €</span><button class="buy" data-name="Déco 11.99" data-price="4,35 € / 3,89 €">Commander</button></div>
+<div class="item"><span class="name">Déco 12.99</span><span class="price">— / 3,90 €</span><button class="buy" data-name="Déco 12.99" data-price="3,90 €">Commander</button></div>
+</article>
+<article class="card"><h2>Exchange</h2><div class="item"><span class="name">Services de change</span><span class="disabled">Non activé</span></div><p class="note">Rubrique visible, sans collecte ni transfert d'argent.</p></article>
+<article class="card"><h2>Account Discord</h2><div class="item"><span class="name">Comptes</span><span class="disabled">Non disponible</span></div><p class="note">La vente de comptes n'est pas proposée.</p></article>
+<article class="card"><h2>VCC</h2><div class="item"><span class="name">Cartes de paiement virtuelles</span><span class="disabled">Non disponible</span></div><p class="note">Aucune carte ou donnée de paiement n'est vendue ici.</p></article>
+<article class="card"><h2>Hébergement</h2>
+<div class="item"><span class="name">VPS</span><span class="price">Dès 3 € / mois</span><button class="buy" data-name="VPS" data-price="Dès 3 € / mois">Commander</button></div>
+<div class="item"><span class="name">Minecraft</span><span class="price">Dès 4 € / mois</span><button class="buy" data-name="Hébergement Minecraft" data-price="Dès 4 € / mois">Commander</button></div>
+<div class="item"><span class="name">Hébergement bot</span><span class="price">Dès 1,50 € / mois</span><button class="buy" data-name="Hébergement bot" data-price="Dès 1,50 € / mois">Commander</button></div>
+</article>
+<article class="card"><h2>IPTV</h2><div class="item"><span class="name">Accès IPTV autorisé</span><span class="disabled">Non activé</span></div><p class="note">Cette rubrique pourra être activée uniquement pour des services disposant des droits de diffusion nécessaires.</p></article>
+</section>
+<footer><span>MIZUKO SHOP · COMMANDES</span><span>DISCORD · MIZUKO</span></footer>
+</main>
+<dialog id="order"><h2 style="margin:0 0 6px">Commande préparée</h2><p style="color:#aaaab5">Produit : <b id="chosen"></b></p><p>Veuillez ouvrir un ticket et montrer cette clé au vendeur.</p><div class="key" id="orderKey"></div><div class="actions"><button class="secondary" id="copy">Copier la clé</button><a class="discord" href="https://discord.gg/mizuko" target="_blank" rel="noopener">Ouvrir Discord</a></div><button class="secondary" id="close" style="width:100%;margin-top:10px;padding:10px;border:0;border-radius:10px">Fermer</button><p class="notice">Maquette : aucun paiement n'est effectué et aucune commande n'est enregistrée sur un serveur.</p></dialog>
+<script>
+const d=document.querySelector('#order');function key(){let a=new Uint8Array(6);crypto.getRandomValues(a);return 'MZ-'+Array.from(a,x=>(x%36).toString(36).toUpperCase()).join('').match(/.{1,3}/g).join('-')}
+document.querySelectorAll('.buy').forEach(b=>b.onclick=()=>{document.querySelector('#chosen').textContent=b.dataset.name+' — '+b.dataset.price;document.querySelector('#orderKey').textContent=key();document.querySelector('#copy').textContent='Copier la clé';d.showModal()});
+document.querySelector('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(document.querySelector('#orderKey').textContent);document.querySelector('#copy').textContent='Clé copiée !'}catch{document.querySelector('#copy').textContent='Copie indisponible'}};
+document.querySelector('#close').onclick=()=>d.close();
+</script></body></html>
